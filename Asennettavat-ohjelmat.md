@@ -1,6 +1,6 @@
-7-zip
-Office
-OBS-studio
-Chrome
-draw.io
-Vmware
+* 7-zip
+* Office
+* OBS-studio
+* Chrome
+* draw.io
+* Vmware
